@@ -5,7 +5,6 @@ A simple Hangman game built with Python and Pygame.
 ## Features
 - Play classic Hangman with a graphical interface
 - Help popup and instructions screen
-- Standalone executable for easy distribution
 
 ## How to Run
 
