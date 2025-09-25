@@ -1,10 +1,4 @@
 import pygame
-import os, sys
-
-def resource_path(rel_path):
-    """Get absolute path to resource (works for dev and PyInstaller exe)"""
-    base_path = getattr(sys, "_MEIPASS", os.path.dirname(os.path.abspath(__file__)))
-    return os.path.join(base_path, rel_path)
 
 # --- Initialization ---
 pygame.init()
